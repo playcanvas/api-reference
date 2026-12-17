@@ -3,7 +3,7 @@
     {
       "name": "engine",
       "url": "https://github.com/playcanvas/engine.git",
-      "branch": "release-2.24",
+      "branch": "release-2.25",
       "searchBoost": 1.25,
       "searchKindBoosts": { "128": 2 }
     },
